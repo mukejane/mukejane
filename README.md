@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Jane
 
-<!--
-**mukejane/mukejane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I contribute small, practical fixes to open-source projects, especially documentation, CI, configuration, scripts, and developer-experience issues.
 
-Here are some ideas to get you started:
+I prefer focused pull requests with clear validation steps, minimal churn, and no unrelated refactors. My goal is to make maintainers' work easier: reproduce the issue, keep the patch narrow, document what changed, and show how it was checked.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I Work
+
+- Keep changes scoped to the linked issue
+- Avoid broad rewrites, generated noise, and dependency churn unless required
+- Include validation notes in pull request descriptions
+- Respect maintainer feedback and project conventions
+- Never include secrets, private data, or unrelated files
+
+When I use coding tools to help, I still review the diff, run local checks where possible, and keep the final change accountable.
+
+## Usual Areas
+
+- Docs and README updates
+- GitHub Actions and CI fixes
+- Config and setup improvements
+- Shell, PowerShell, and small utility scripts
+- Lightweight test or developer-experience improvements
